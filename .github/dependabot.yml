@@ -15,5 +15,5 @@ updates:
       interval: "weekly"
     open-pull-requests-limit: 5
     groups:
-      github-actions-minor-patch:
-        update-types: ["minor", "patch"]
+      github-actions:
+        patterns: ["*"]
